@@ -11,7 +11,7 @@ st.set_page_config(page_title="SMU Global Economics Stock Game", layout="wide")
 
 st.markdown("""
     <h2 style='font-size: 24px; font-weight: bold; margin-bottom: 0px;'>smu 글로벌경제학과</h2>
-    <h1 style='font-size: 32px; font-weight: bold; margin-top: 0px;'>실전 주식투자 게임 (서버 최적화 버전)</h1>
+    <h1 style='font-size: 32px; font-weight: bold; margin-top: 0px;'>실전 주식투자 게임 NEW</h1>
     """, unsafe_allow_html=True)
 
 # 2. Firebase 초기화 및 연동 (중복 초기화 방지)
